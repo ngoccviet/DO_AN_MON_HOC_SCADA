@@ -1,0 +1,10 @@
+# Visual Studio build output and local caches
+.vs/
+**/bin/
+**/obj/
+**/packages/
+*.user
+*.suo
+# Temporary locks
+*.lock
+~*
